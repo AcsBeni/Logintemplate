@@ -20,7 +20,7 @@ export class Navbar {
     this.navItems = [             
       { name: 'Home', url: '/main', icon: 'bi bi-house-fill' },
       { name: 'Login', url: '/login', icon: 'bi bi-box-arrow-in-right' },
-      { name: 'Registration', url: '/register', icon: 'bi bi-person-add' }
+      { name: 'Registration', url: '/registration', icon: 'bi bi-person-add' }
     ];
   }
 
