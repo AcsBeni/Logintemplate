@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterModule } from '@angular/router';
+import { Apiservice } from '../../services/api.service';
 
 @Component({
   selector: 'app-registration',
@@ -8,6 +9,9 @@ import { RouterModule } from '@angular/router';
   styleUrl: './registration.scss'
 })
 export class Registration {
+  constructor(    private api:Apiservice
+    ){
+    }
   registration(){
 
   }

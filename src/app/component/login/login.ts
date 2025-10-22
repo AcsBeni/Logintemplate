@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from "@angular/router";
+import { Apiservice } from '../../services/api.service';
+
 
 @Component({
   selector: 'app-login',
@@ -8,5 +10,8 @@ import { RouterLink } from "@angular/router";
   styleUrl: './login.scss'
 })
 export class Login {
-
+  constructor(    private api:Apiservice
+  ){
+  }
+  login(){}
 }
